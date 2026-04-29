@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sunrise and Weather | Marion Military Institute</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <link rel="stylesheet" href="./css/style.css">
+</head>
+<body data-page="sunrise">
+    <a class="skip-link" href="#main-content">Skip to main content</a>
+
+    <header class="site-header">
+        <div class="container py-3">
+            <div class="row align-items-center g-3">
+                <div class="col-lg-6">
+                    <a class="brand-lockup text-decoration-none" href="./index.html">
+                        <img class="brand-logo" src="./images/mmi_logo.png" alt="Marion Military Institute logo">
+                        <div>
+                            <p class="brand-eyebrow mb-1">Campus Life Super App</p>
+                            <p class="brand-title mb-0">Marion Military Institute</p>
+                        </div>
+                    </a>
+                </div>
+                <div class="col-lg-6">
+                    <div class="d-flex flex-wrap justify-content-lg-end gap-2">
+                        <a class="btn btn-light btn-sm" href="https://marionmilitary.edu/" target="_blank" rel="noreferrer">Visit Official MMI Site</a>
+                        <a class="btn btn-outline-light btn-sm" href="https://marionmilitary.edu/cadets/" target="_blank" rel="noreferrer">Open Cadet Resources</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <nav class="site-nav" aria-label="Primary navigation">
+            <div class="container pb-3">
+                <div class="row g-2">
+                    <div class="col-md-4">
+                        <a class="nav-button" href="./index.html">Cadet Home</a>
+                    </div>
+                    <div class="col-md-4">
+                        <a class="nav-button" href="./cadet_map.html">Cadet Map</a>
+                    </div>
+                    <div class="col-md-4">
+                        <a class="nav-button nav-button-active" href="./sunrise_sunset.html" aria-current="page">Sunrise and Weather</a>
+                    </div>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <main id="main-content" class="page-shell">
+        <div class="container py-4 py-lg-5">
+            <section class="results-panel mb-4" aria-labelledby="solar-results-title">
+                <h1 id="solar-results-title" class="display-6 fw-bold mb-3">Solar results</h1>
+                <p id="solar-date-text" class="fs-5 fw-semibold mb-4">Loading solar information for today.</p>
+                <div class="row g-3">
+                    <div class="col-md-6">
+                        <article class="data-card">
+                            <h2 class="data-label">Sunrise</h2>
+                            <p id="sunrise-time" class="data-number mb-0">--</p>
+                        </article>
+                    </div>
+                    <div class="col-md-6">
+                        <article class="data-card">
+                            <h2 class="data-label">Sunset</h2>
+                            <p id="sunset-time" class="data-number mb-0">--</p>
+                        </article>
+                    </div>
+                    <div class="col-md-6">
+                        <article class="data-card">
+                            <h2 class="data-label">Solar noon</h2>
+                            <p id="solar-noon-time" class="data-number mb-0">--</p>
+                        </article>
+                    </div>
+                    <div class="col-md-6">
+                        <article class="data-card">
+                            <h2 class="data-label">Day length</h2>
+                            <p id="day-length" class="data-number mb-0">--</p>
+                        </article>
+                    </div>
+                    <div class="col-md-6">
+                        <article class="data-card">
+                            <h2 class="data-label">Civil twilight begin</h2>
+                            <p id="civil-begin-time" class="data-number mb-0">--</p>
+                        </article>
+                    </div>
+                    <div class="col-md-6">
+                        <article class="data-card">
+                            <h2 class="data-label">Civil twilight end</h2>
+                            <p id="civil-end-time" class="data-number mb-0">--</p>
+                        </article>
+                    </div>
+                </div>
+            </section>
+
+            <section class="results-panel" aria-labelledby="weather-title">
+                <h2 id="weather-title" class="display-6 fw-bold mb-3">Current weather</h2>
+                <p id="weather-status" class="fs-5 fw-semibold mb-4">Loading weather data.</p>
+                <div class="row g-3">
+                    <div class="col-md-6 col-xl-3">
+                        <article class="data-card">
+                            <h3 class="data-label">Condition</h3>
+                            <p id="weather-condition" class="data-number mb-0">--</p>
+                        </article>
+                    </div>
+                    <div class="col-md-6 col-xl-3">
+                        <article class="data-card">
+                            <h3 class="data-label">Temperature</h3>
+                            <p id="weather-temp" class="data-number mb-0">--</p>
+                        </article>
+                    </div>
+                    <div class="col-md-6 col-xl-3">
+                        <article class="data-card">
+                            <h3 class="data-label">Feels like</h3>
+                            <p id="weather-feels-like" class="data-number mb-0">--</p>
+                        </article>
+                    </div>
+                    <div class="col-md-6 col-xl-3">
+                        <article class="data-card">
+                            <h3 class="data-label">Wind chill</h3>
+                            <p id="weather-wind-chill" class="data-number mb-0">--</p>
+                        </article>
+                    </div>
+                </div>
+            </section>
+        </div>
+    </main>
+
+    <script src="./js/script.js"></script>
+</body>
+</html>
